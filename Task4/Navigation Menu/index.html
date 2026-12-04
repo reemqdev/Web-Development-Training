@@ -1,0 +1,687 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechNova - Technology, innovation and digital solutions.">
+    <title>TechNova | Technology & Innovation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a href="#home" class="logo">Tech<span>Nova</span><i>.</i></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+
+                    <li class="dropdown" id="servicesDropdown">
+                        <a href="#services" class="dropdown-toggle" id="dropdownToggle">
+                            Services <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu" id="dropdownMenu">
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">Mobile Applications</a></li>
+                            <li><a href="#services">UI/UX Design</a></li>
+                            <li><a href="#products">Tech Products</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#team">Our Team</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contact" class="header-cta">Let's Talk <i class="fas fa-arrow-right"></i></a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-decoration hero-decoration-one"></div>
+            <div class="hero-decoration hero-decoration-two"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR DIGITAL FUTURE STARTS HERE</span>
+
+                    <h1>Building Ideas Into <span>Digital Reality.</span></h1>
+
+                    <p>
+                        We combine creativity, technology, and innovation
+                        to create digital experiences that move your business forward.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Explore Services <i class="fas fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-outline">Discover More</a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="trust-icon"><i class="fas fa-shield-halved"></i></div>
+                        <div>
+                            <strong>Smart Technology</strong>
+                            <span>Solutions made for you</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-frame">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                             alt="Modern technology workspace">
+                    </div>
+
+                    <div class="floating-card floating-card-top">
+                        <span class="floating-icon"><i class="fas fa-code"></i></span>
+                        <div><strong>Creative Code</strong><small>Built with purpose</small></div>
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+                        <span class="floating-icon olive-icon"><i class="fas fa-lightbulb"></i></span>
+                        <div><strong>Fresh Ideas</strong><small>Future-focused thinking</small></div>
+                    </div>
+
+                    <div class="hero-circle"></div>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom-line"></div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="container about-layout">
+
+                <div class="about-visual">
+                    <div class="about-image-main">
+                        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+                             alt="Team collaborating in an office">
+                    </div>
+
+                    <div class="about-stamp">
+                        <i class="fas fa-rocket"></i>
+                        <strong>Think.</strong>
+                        <strong>Create.</strong>
+                        <strong>Innovate.</strong>
+                    </div>
+
+                    <div class="about-side-shape"></div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag">WHO WE ARE</span>
+                    <h2>Technology With a <span>Human Touch.</span></h2>
+
+                    <p>
+                        TechNova is a technology-focused company dedicated to
+                        creating practical digital solutions. We help individuals
+                        and businesses turn their ideas into meaningful products.
+                    </p>
+
+                    <p>
+                        From website development to mobile applications and
+                        creative digital experiences, we believe that great
+                        technology should be useful, accessible, and inspiring.
+                    </p>
+
+                    <div class="about-points">
+                        <div><i class="fas fa-circle-check"></i> Creative thinking and innovation</div>
+                        <div><i class="fas fa-circle-check"></i> User-focused digital experiences</div>
+                        <div><i class="fas fa-circle-check"></i> Reliable and modern solutions</div>
+                    </div>
+
+                    <a href="#services" class="btn btn-primary">Discover Our Work <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="section services-section" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">WHAT WE DO</span>
+                    <h2>Our <span>Services</span></h2>
+                    <p>Digital services that help your ideas grow into reality.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                        <span class="service-number">01</span>
+                        <h3>Web Development</h3>
+                        <p>Responsive, modern websites designed to create a strong online presence.</p>
+                        <a href="#contact" class="text-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                        <span class="service-number">02</span>
+                        <h3>Mobile Applications</h3>
+                        <p>Useful mobile applications that make everyday digital experiences easier.</p>
+                        <a href="#contact" class="text-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-pen-ruler"></i></div>
+                        <span class="service-number">03</span>
+                        <h3>UI/UX Design</h3>
+                        <p>Thoughtful interfaces that balance visual identity with usability.</p>
+                        <a href="#contact" class="text-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                        <span class="service-number">04</span>
+                        <h3>Full-Stack Solutions</h3>
+                        <p>Complete digital solutions connecting front-end and back-end technologies.</p>
+                        <a href="#contact" class="text-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="section why-section">
+            <div class="container why-layout">
+
+                <div class="why-content">
+                    <span class="section-tag">THE TECHNOVA DIFFERENCE</span>
+                    <h2>Why Choose <span>Us?</span></h2>
+                    <p class="why-intro">
+                        We focus on more than just technology. We focus on
+                        creating value through every detail.
+                    </p>
+
+                    <div class="features-list">
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                            <div><h3>Smart Innovation</h3><p>We turn fresh ideas into practical digital solutions.</p></div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                            <div><h3>User-Focused Approach</h3><p>We design around real needs and meaningful experiences.</p></div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                            <div><h3>Quality & Detail</h3><p>We care about performance, clarity, and every small detail.</p></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="why-visual">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=900"
+                         alt="Team working together">
+
+                    <div class="why-note">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Great things happen when creativity meets technology.</p>
+                        <span>— The TechNova Team</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- OUR TEAM -->
+        <section class="section team-section" id="team">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">MEET THE PEOPLE</span>
+                    <h2>Our Creative <span>Team</span></h2>
+                    <p>Different skills, one shared vision.</p>
+                </div>
+
+                <div class="team-grid">
+
+                    <article class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600" alt="Sarah Ahmed">
+                            <div class="team-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info"><h3>Sarah Ahmed</h3><span>UI/UX Designer</span></div>
+                    </article>
+
+                    <article class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600" alt="Omar Ali">
+                            <div class="team-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info"><h3>Omar Ali</h3><span>Web Developer</span></div>
+                    </article>
+
+                    <article class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600" alt="Lina Khaled">
+                            <div class="team-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info"><h3>Lina Khaled</h3><span>Mobile Developer</span></div>
+                    </article>
+
+                    <article class="team-card">
+                        <div class="team-image">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600" alt="Khaled Hassan">
+                            <div class="team-social">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info"><h3>Khaled Hassan</h3><span>Project Manager</span></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PRODUCTS: GRID AND LIST VIEW -->
+        <section class="section products-section" id="products">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">TECH STORE</span>
+                    <h2>Explore Our <span>Products</span></h2>
+                    <p>Discover technology essentials selected for your everyday life.</p>
+                </div>
+
+                <div class="products-toolbar">
+                    <div>
+                        <strong>Featured Collection</strong>
+                        <span>Explore our latest picks</span>
+                    </div>
+
+                    <div class="view-controls">
+                        <button class="view-btn active" id="gridViewBtn" aria-label="Grid view">
+                            <i class="fas fa-border-all"></i> Grid
+                        </button>
+                        <button class="view-btn" id="listViewBtn" aria-label="List view">
+                            <i class="fas fa-list"></i> List
+                        </button>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="productsContainer">
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <span class="product-label">POPULAR</span>
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700" alt="Laptop">
+                            <button class="product-favorite" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">LAPTOPS</span>
+                            <h3>ProBook Laptop</h3>
+                            <p>Powerful performance for productivity, creativity, and everyday work.</p>
+                            <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> <span>4.0</span></div>
+                            <div class="product-bottom"><strong>$899.00</strong><button class="add-cart-btn">Add to Cart <i class="fas fa-arrow-right"></i></button></div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <span class="product-label olive-label">NEW</span>
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700" alt="Headphones">
+                            <button class="product-favorite" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">AUDIO</span>
+                            <h3>Wireless Headphones</h3>
+                            <p>Enjoy immersive sound and comfortable listening wherever you go.</p>
+                            <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> <span>4.0</span></div>
+                            <div class="product-bottom"><strong>$120.00</strong><button class="add-cart-btn">Add to Cart <i class="fas fa-arrow-right"></i></button></div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Smart watch">
+                            <button class="product-favorite" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">WEARABLES</span>
+                            <h3>Smart Watch Pro</h3>
+                            <p>Stay connected and keep track of your daily activities.</p>
+                            <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> <span>4.0</span></div>
+                            <div class="product-bottom"><strong>$160.00</strong><button class="add-cart-btn">Add to Cart <i class="fas fa-arrow-right"></i></button></div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <span class="product-label">SALE</span>
+                            <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=700" alt="Tablet">
+                            <button class="product-favorite" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">DEVICES</span>
+                            <h3>Modern Tablet</h3>
+                            <p>A lightweight companion for entertainment and productivity.</p>
+                            <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> <span>4.0</span></div>
+                            <div class="product-bottom"><strong>$450.00</strong><button class="add-cart-btn">Add to Cart <i class="fas fa-arrow-right"></i></button></div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SOCIAL SHARE -->
+        <section class="section share-section">
+            <div class="container share-layout">
+
+                <div class="share-copy">
+                    <span class="section-tag">SPREAD THE WORD</span>
+                    <h2>Like What You See? <span>Share It.</span></h2>
+                    <p>Help others discover TechNova. Share our digital world with your friends.</p>
+                </div>
+
+                <div class="share-widget" id="shareWidget">
+                    <ul>
+                        <li>
+                            <button class="share-main-btn" id="shareMainBtn" aria-expanded="false">
+                                <span class="share-main-text">SHARE</span>
+                                <span class="share-main-icon"><i class="fas fa-plus"></i></span>
+                            </button>
+                        </li>
+                        <li><a class="share-option facebook" href="#" data-share="facebook"><span class="share-option-icon"><i class="fab fa-facebook-f"></i></span><span>Facebook</span></a></li>
+                        <li><a class="share-option twitter" href="#" data-share="twitter"><span class="share-option-icon"><i class="fab fa-x-twitter"></i></span><span>Twitter / X</span></a></li>
+                        <li><a class="share-option instagram" href="#" data-share="instagram"><span class="share-option-icon"><i class="fab fa-instagram"></i></span><span>Instagram</span></a></li>
+                        <li><a class="share-option reddit" href="#" data-share="reddit"><span class="share-option-icon"><i class="fab fa-reddit-alien"></i></span><span>Reddit</span></a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- NEUMORPHISM CARDS -->
+        <section class="section neumorphism-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">OUR CORE VALUES</span>
+                    <h2>Designed Around <span>Excellence</span></h2>
+                    <p>Hover over each card and discover what drives us forward.</p>
+                </div>
+
+                <div class="neu-grid">
+
+                    <article class="neu-card">
+                        <div class="neu-icon"><i class="fas fa-lightbulb"></i></div>
+                        <span class="neu-number">01 / IDEAS</span>
+                        <h3>Innovation</h3>
+                        <p>We explore new possibilities and transform creative thinking into meaningful solutions.</p>
+                        <a href="#about" aria-label="Learn about innovation"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="neu-card">
+                        <div class="neu-icon"><i class="fas fa-gem"></i></div>
+                        <span class="neu-number">02 / QUALITY</span>
+                        <h3>Excellence</h3>
+                        <p>We pay attention to the details that make every experience reliable and memorable.</p>
+                        <a href="#services" aria-label="Learn about excellence"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                    <article class="neu-card">
+                        <div class="neu-icon"><i class="fas fa-people-group"></i></div>
+                        <span class="neu-number">03 / PEOPLE</span>
+                        <h3>Collaboration</h3>
+                        <p>We believe the best results come from teamwork, communication, and shared ideas.</p>
+                        <a href="#team" aria-label="Meet our team"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FEATURED PRODUCT CARD -->
+        <section class="section featured-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">EDITOR'S PICK</span>
+                    <h2>Product <span>Spotlight</span></h2>
+                    <p>A closer look at one of our featured products.</p>
+                </div>
+
+                <article class="featured-product-card">
+
+                    <div class="featured-product-image">
+                        <span class="featured-ribbon">FEATURED PRODUCT</span>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000" alt="Smart Watch Pro">
+                        <div class="featured-image-caption">TECHNOLOGY THAT FITS YOUR LIFE</div>
+                    </div>
+
+                    <div class="featured-product-content">
+                        <span class="product-category">SMART WEARABLE</span>
+                        <h2>Smart Watch Pro</h2>
+
+                        <div class="featured-rating">
+                            <span><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
+                            <small>4.0 Customer Rating</small>
+                        </div>
+
+                        <p>
+                            A stylish everyday companion designed to keep you
+                            connected, organized, and active. Enjoy a modern
+                            look with practical smart features.
+                        </p>
+
+                        <div class="featured-specs">
+                            <div><i class="fas fa-check"></i> Smart notifications</div>
+                            <div><i class="fas fa-check"></i> Daily activity tracking</div>
+                            <div><i class="fas fa-check"></i> Modern lightweight design</div>
+                        </div>
+
+                        <div class="featured-purchase">
+                            <div><strong>$160.00</strong><span>Free shipping</span></div>
+                            <button class="featured-cart-btn"><i class="fas fa-cart-shopping"></i> Add to Cart</button>
+                        </div>
+                    </div>
+
+                </article>
+            </div>
+        </section>
+
+
+        <!-- TO-DO LIST -->
+        <section class="section todo-section" id="todo">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">PLAN YOUR DAY</span>
+                    <h2>Your Personal <span>To-do List</span></h2>
+                    <p>Organize your tasks, track your progress, and get things done.</p>
+                </div>
+
+                <div class="todo-app">
+
+                    <div class="todo-top">
+                        <div>
+                            <span class="todo-date-label">YOUR PRODUCTIVITY SPACE</span>
+                            <h3>Today's Tasks</h3>
+                        </div>
+                        <div class="todo-top-icon"><i class="fas fa-list-check"></i></div>
+                    </div>
+
+                    <form class="todo-form" id="todoForm">
+                        <input type="text" id="todoInput" placeholder="What do you need to do?" maxlength="100" autocomplete="off" required>
+                        <button type="submit"><i class="fas fa-plus"></i> Add Task</button>
+                    </form>
+
+                    <div class="todo-progress">
+                        <div class="todo-progress-text">
+                            <span id="todoProgressLabel">Your progress</span>
+                            <strong id="todoProgressPercent">0%</strong>
+                        </div>
+                        <div class="todo-progress-track"><span id="todoProgressBar"></span></div>
+                    </div>
+
+                    <ul class="todo-list" id="todoList">
+                        <li class="todo-empty" id="todoEmpty">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>No tasks yet. Add your first task above!</span>
+                        </li>
+                    </ul>
+
+                    <div class="todo-footer">
+                        <span id="todoCount">0 tasks remaining</span>
+                        <button type="button" id="clearCompletedBtn">Clear completed</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="container contact-layout">
+
+                <div class="contact-content">
+                    <span class="section-tag">LET'S CONNECT</span>
+                    <h2>Have an Idea? <span>Let's Build It.</span></h2>
+                    <p>
+                        Tell us about your next project. We would love to hear
+                        your ideas and explore how technology can help.
+                    </p>
+
+                    <div class="contact-detail"><i class="fas fa-envelope"></i><span>hello@technova.example</span></div>
+                    <div class="contact-detail"><i class="fas fa-location-dot"></i><span>Amman, Jordan</span></div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">Subject</label>
+                        <input type="text" id="contactSubject" placeholder="What is your project about?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea id="contactMessage" rows="5" placeholder="Tell us more about your idea..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary contact-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <p class="form-feedback" id="contactFeedback" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">Tech<span>Nova</span><i>.</i></a>
+                <p>Innovating today, building tomorrow. Technology with purpose and creativity.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#about">About Us</a>
+                <a href="#services">Our Services</a>
+                <a href="#team">Our Team</a>
+                <a href="#products">Products</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#features">Why Choose Us</a>
+                <a href="#todo">To-do List</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Our Journey</h3>
+                <div>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 TechNova. All Rights Reserved.</p>
+                <a href="#home">Back to top <i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+        <p class="made-by">Made by Reem</p>
+    </footer>
+
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
